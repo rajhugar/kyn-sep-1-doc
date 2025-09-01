@@ -11,5 +11,5 @@ choco install vscode
 choco install azure-cli
 ##to verify the package
 terraform --version
-git --version 
+git version 
 az 
