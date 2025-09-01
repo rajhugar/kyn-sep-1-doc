@@ -1,0 +1,255 @@
+2025-09-01 09:42:27 From Gopal Das to Everyone:
+	https://docs.google.com/spreadsheets/d/1s2ViBuiE5OQ9fSJsXUYhgR0N0jFY5tUDIy0uudHwxkA/edit?usp=sharing
+	
+2025-09-01 09:43:01 From Gopal Das to Everyone:
+	https://docs.google.com/spreadsheets/d/1s2ViBuiE5OQ9fSJsXUYhgR0N0jFY5tUDIy0uudHwxkA/edit?usp=sharing
+	
+2025-09-01 09:43:02 From GhanshamDwivedi to Everyone:
+	Ghansham Dwivedi
+	
+2025-09-01 09:43:42 From Prasanth N to Everyone:
+	Prasanth Namboodiri
+	
+2025-09-01 09:43:42 From YogendraSankarapu to Everyone:
+	Yogendra Sankarapu
+	
+2025-09-01 09:45:07 From Gopal Das to Everyone:
+	https://docs.google.com/spreadsheets/d/1s2ViBuiE5OQ9fSJsXUYhgR0N0jFY5tUDIy0uudHwxkA/edit?usp=sharing
+	
+2025-09-01 09:46:01 From Gopal Das to Everyone:
+	https://docs.google.com/spreadsheets/d/1s2ViBuiE5OQ9fSJsXUYhgR0N0jFY5tUDIy0uudHwxkA/edit?usp=sharing
+	
+2025-09-01 10:46:15 From YogendraMallikarjuna to Everyone:
+	done
+	
+2025-09-01 10:46:16 From NageshHebbar to Everyone:
+	done
+	
+2025-09-01 10:46:16 From Rajkumar Hugar to Everyone:
+	Done
+	
+2025-09-01 10:46:18 From Imran Ahmad to Everyone:
+	done
+	
+2025-09-01 10:46:20 From ParijatKumar to Everyone:
+	done
+	
+2025-09-01 10:46:23 From Jeevan to Everyone:
+	done
+	
+2025-09-01 10:46:25 From Santhosh Vandrangi to Everyone:
+	done
+	
+2025-09-01 10:46:34 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-01 10:46:35 From Srikanth Maganti to Everyone:
+	👍
+	
+2025-09-01 10:48:21 From NagarajuJangili to Everyone:
+	Done
+	
+2025-09-01 10:49:16 From Raghavendra Chitturi - Linux to Everyone:
+	done
+	
+2025-09-01 10:49:47 From YogendraSankarapu to Everyone:
+	done
+	
+2025-09-01 10:58:41 From Raghavendra Chitturi to Everyone:
+	my VM is created.
+	
+2025-09-01 11:01:57 From Prasanth N to Everyone:
+	done
+	
+2025-09-01 11:02:38 From NageshHebbar to Everyone:
+	done
+	
+2025-09-01 11:04:28 From ParijatKumar to Everyone:
+	RDP done
+	
+2025-09-01 11:06:55 From Santhosh Vandrangi to Everyone:
+	RDP done
+	
+2025-09-01 11:07:13 From Prasanth N to Everyone:
+	RDP done
+	
+2025-09-01 11:08:25 From Rajkumar Hugar to Everyone:
+	RDP done
+	
+2025-09-01 11:11:19 From YogendraSankarapu to Everyone:
+	Done
+	
+2025-09-01 11:13:24 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/terraform%20package%20installation
+	
+2025-09-01 11:19:17 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/terraform%20package%20installation '
+	
+2025-09-01 11:25:03 From Raghavendra Chitturi to Everyone:
+	yes
+	
+2025-09-01 11:25:38 From Gopal Das to Everyone:
+	refreshenv
+	
+2025-09-01 11:27:55 From Rajkumar Hugar to Everyone:
+	After reboot it works.
+	
+2025-09-01 11:28:15 From MeghaKumari to Everyone:
+	done
+	
+2025-09-01 11:31:21 From YogendraMallikarjuna to Everyone:
+	Yes
+	
+2025-09-01 11:31:26 From NagarajuJangili to Everyone:
+	Done
+	
+2025-09-01 11:31:27 From Gopal Das to Everyone:
+	20 min
+	
+2025-09-01 11:31:29 From Gopal Das to Everyone:
+	11:50
+	
+2025-09-01 11:31:31 From Rajkumar Hugar to Everyone:
+	ok
+	
+2025-09-01 11:31:34 From NageshHebbar to Everyone:
+	ok
+	
+2025-09-01 11:54:26 From GhanshamDwivedi to Everyone:
+	Done
+	
+2025-09-01 11:55:14 From Imran Ahmad to Everyone:
+	back
+	
+2025-09-01 11:55:16 From YogendraMallikarjuna to Everyone:
+	back
+	
+2025-09-01 11:55:21 From Rajkumar Hugar to Everyone:
+	back
+	
+2025-09-01 11:55:24 From Srikanth Maganti to Everyone:
+	back
+	
+2025-09-01 11:57:13 From Raghavendra Chitturi to Everyone:
+	back
+	
+2025-09-01 11:57:57 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/service%20principal
+	
+2025-09-01 12:03:50 From Srikanth Maganti to Everyone:
+	Done
+	
+2025-09-01 12:04:14 From NageshHebbar to Everyone:
+	done
+	
+2025-09-01 12:04:36 From GhanshamDwivedi to Everyone:
+	dir
+	
+2025-09-01 12:08:53 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-01 12:12:00 From Prasanth N to Everyone:
+	done
+	
+2025-09-01 12:13:02 From YogendraSankarapu to Everyone:
+	done
+	
+2025-09-01 13:08:29 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/terraform-tocreate-rg
+	
+2025-09-01 13:09:23 From Imran Ahmad to Everyone:
+	before destrotying anything is there any option to take backup
+	
+2025-09-01 13:09:48 From Gopal Das to Everyone:
+	out
+	
+2025-09-01 13:23:00 From Srikanth Maganti to Everyone:
+	Done
+	
+2025-09-01 13:24:20 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-01 13:30:19 From NageshHebbar to Everyone:
+	Done
+	
+2025-09-01 13:38:24 From ParijatKumar to Everyone:
+	Done
+	
+2025-09-01 14:29:31 From Imran Ahmad to Everyone:
+	back
+	
+2025-09-01 14:30:42 From YogendraMallikarjuna to Everyone:
+	Back
+	
+2025-09-01 14:31:54 From NagarajuJangili to Everyone:
+	back
+	
+2025-09-01 14:32:06 From Rajkumar Hugar to Everyone:
+	Back
+	
+2025-09-01 14:52:10 From Gopal Das to Everyone:
+	https://github.com/pradeepsharmakyndryl/terraform-amdoc-azure-bastion/tree/master/11-Azure-Linux-Virtual-Machine
+	
+2025-09-01 14:53:05 From Gopal Das to Everyone:
+	https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/linux_virtual_machine
+	
+2025-09-01 14:54:52 From Gopal Das to Everyone:
+	https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/virtual_network
+	
+2025-09-01 15:44:38 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/terrform-manifest-clone
+	
+2025-09-01 15:48:14 From Gopal Das to Everyone:
+	git clone https://gitlab.com/gopal1409/terraform-manifest-sept1.git
+	
+2025-09-01 15:56:08 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-01 15:56:31 From Prasanth N to Everyone:
+	done
+	
+2025-09-01 15:58:12 From NageshHebbar to Everyone:
+	done
+	
+2025-09-01 16:02:37 From ParijatKumar to Everyone:
+	done
+	
+2025-09-01 16:04:16 From Gopal Das to Everyone:
+	https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/subnet
+	
+2025-09-01 16:12:43 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-01 16:13:14 From Gopal Das to Everyone:
+	terraform apply
+	
+2025-09-01 16:15:39 From Srikanth Maganti to Everyone:
+	Done
+	
+2025-09-01 16:15:41 From Prasanth N to Everyone:
+	done
+	
+2025-09-01 16:17:10 From Gopal Das to Everyone:
+	terraform graph
+	
+2025-09-01 16:17:37 From Gopal Das to Everyone:
+	https://dreampuf.github.io/GraphvizOnline/
+	
+2025-09-01 16:34:50 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-01 16:36:06 From Prasanth N to Everyone:
+	done
+	
+2025-09-01 16:36:14 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-01 16:44:01 From Gopal Das to Everyone:
+	https://developer.hashicorp.com/terraform/language/meta-arguments/for_each
+	
+2025-09-01 16:53:54 From Prasanth N to Everyone:
+	done
+	
+2025-09-01 16:54:55 From Rajkumar Hugar to Everyone:
+	Done
+	
