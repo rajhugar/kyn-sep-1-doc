@@ -1,0 +1,22 @@
+##we will create a folder in our desktop
+#then open the visual studio code 
+and select the folder 
+##inside the folder create a file
+provider.tf 
+#############
+copy only the provider block and paste it in the file and save it
+################
+https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs
+#once saved 
+####at the top in visual studio code clock on three dot 
+a terminal will open 
+###do
+terraform init 
+##lets create the resource.tf file 
+https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/resource_group
+#change is the name of the resource group and location to eastus
+###after that inside the same folder 
+terraform validate
+terraform plan 
+terraform apply 
+terraform destroy
