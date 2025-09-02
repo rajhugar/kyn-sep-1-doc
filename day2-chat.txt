@@ -1,0 +1,286 @@
+2025-09-01 16:12:44 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-01 16:13:15 From Gopal Das to Everyone:
+	terraform apply
+	
+2025-09-01 16:15:39 From Srikanth Maganti to Everyone:
+	Done
+	
+2025-09-01 16:15:42 From Prasanth N to Everyone:
+	done
+	
+2025-09-01 16:17:11 From Gopal Das to Everyone:
+	terraform graph
+	
+2025-09-01 16:17:37 From Gopal Das to Everyone:
+	https://dreampuf.github.io/GraphvizOnline/
+	
+2025-09-01 16:34:51 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-01 16:36:06 From Prasanth N to Everyone:
+	done
+	
+2025-09-01 16:36:14 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-01 16:44:02 From Gopal Das to Everyone:
+	https://developer.hashicorp.com/terraform/language/meta-arguments/for_each
+	
+2025-09-01 16:53:55 From Prasanth N to Everyone:
+	done
+	
+2025-09-01 16:54:55 From Rajkumar Hugar to Everyone:
+	Done
+	
+2025-09-02 10:05:17 From Gopal Das to Everyone:
+	https://developer.hashicorp.com/terraform/language/meta-arguments/for_each
+	
+2025-09-02 10:09:32 From Gopal Das to Everyone:
+	terraform apply --auto-approve
+	
+2025-09-02 10:09:44 From Gopal Das to Everyone:
+	terraform destroy --auto-approve
+	
+2025-09-02 10:24:03 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/terraform-manifest-sept1.git
+	
+2025-09-02 10:28:50 From Gopal Das to Everyone:
+	https://github.com/gopal1409/terraform-amdoc-azure-bastion
+	
+2025-09-02 10:30:16 From Gopal Das to Everyone:
+	https://github.com/gopal1409/aws-documentation-terraform
+	
+2025-09-02 10:41:35 From Gopal Das to Everyone:
+	https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/network_interface
+	
+2025-09-02 10:48:56 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-02 10:51:30 From NageshHebbar to Everyone:
+	done
+	
+2025-09-02 10:52:05 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-02 10:52:50 From Prasanth N to Everyone:
+	done
+	
+2025-09-02 10:54:59 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-02 10:55:13 From ParijatKumar to Everyone:
+	done
+	
+2025-09-02 10:55:18 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-02 10:55:23 From NagarajuJangili to Everyone:
+	Done
+	
+2025-09-02 10:55:44 From MeghaKumari to Everyone:
+	done
+	
+2025-09-02 10:57:54 From Santhosh Vandrangi to Everyone:
+	done
+	
+2025-09-02 10:57:56 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-02 11:00:44 From Srikanth Maganti to Everyone:
+	kuser02@vinsystrainings.onmicrosoft.com
+	
+2025-09-02 11:21:21 From Gopal Das to Everyone:
+	Replying to "kuser02@vinsystrainings.onmicrosoft.com":
+	Loxo2798
+	
+2025-09-02 11:21:42 From Gopal Das to Everyone:
+	Loxo2798
+	
+2025-09-02 11:26:06 From Srikanth Maganti to Everyone:
+	thx
+	
+2025-09-02 11:27:21 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/generate-ssh-key
+	
+2025-09-02 11:51:55 From Gopal Das to Everyone:
+	4  az vm image list    5  az vm image list --publisher "Redhat"    6  az vm image list --publisher "Canonical"    7  az vm image list --publisher "Microsoft"
+	
+2025-09-02 12:04:42 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-02 12:04:44 From Gopal Das to Everyone:
+	terraform apply
+	
+2025-09-02 12:08:13 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/terraform-manifest-sept1.git
+	
+2025-09-02 12:13:48 From Gopal Das to Everyone:
+	ssh -i .\terraform-azure.pem azureuser@publicip
+	
+2025-09-02 12:13:54 From Gopal Das to Everyone:
+	curl localhost
+	
+2025-09-02 12:13:55 From Gopal Das to Everyone:
+	exit
+	
+2025-09-02 12:16:26 From Prasanth N to Everyone:
+	done
+	
+2025-09-02 12:19:09 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-02 12:19:39 From NageshHebbar to Everyone:
+	done
+	
+2025-09-02 12:19:58 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-02 12:20:07 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-02 12:22:41 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-02 12:23:29 From NagarajuJangili to Everyone:
+	Done
+	
+2025-09-02 12:26:43 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-02 12:26:45 From Gopal Das to Everyone:
+	terraform apply
+	
+2025-09-02 12:27:22 From YogendraMallikarjuna to Everyone:
+	Yes, Its working.
+	
+2025-09-02 12:45:09 From NagarajuJangili to Everyone:
+	terraform destroy 
+	
+	11 resources got destroyed
+	
+2025-09-02 12:51:44 From Gopal Das to Everyone:
+	2: till lunch
+	
+2025-09-02 14:01:58 From Rajkumar Hugar to Everyone:
+	back
+	
+2025-09-02 14:03:25 From YogendraMallikarjuna to Everyone:
+	back
+	
+2025-09-02 14:04:16 From NagarajuJangili to Everyone:
+	back
+	
+2025-09-02 14:07:34 From YogendraSankarapu to Everyone:
+	back
+	
+2025-09-02 14:07:55 From Raghavendra Chitturi to Everyone:
+	back
+	
+2025-09-02 14:07:59 From NageshHebbar to Everyone:
+	back
+	
+2025-09-02 14:08:01 From ParijatKumar to Everyone:
+	back
+	
+2025-09-02 14:08:04 From Santhosh Vandrangi to Everyone:
+	back
+	
+2025-09-02 14:08:08 From AsmaSarwar to Everyone:
+	back
+	
+2025-09-02 14:08:09 From Srikanth Maganti to Everyone:
+	👍
+	
+2025-09-02 14:09:03 From Imran Ahmad to Everyone:
+	back
+	
+2025-09-02 14:49:08 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/terraform-manifest-sept1
+	
+2025-09-02 14:57:22 From Gopal Das to Everyone:
+	git stash
+	
+2025-09-02 14:57:24 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-02 14:57:36 From Gopal Das to Everyone:
+	then change the rg name from a1. generic variable file
+	
+2025-09-02 14:58:21 From ParijatKumar to Everyone:
+	stash
+	
+2025-09-02 14:59:45 From NageshHebbar to Everyone:
+	done
+	
+2025-09-02 15:00:11 From Prasanth N to Everyone:
+	done
+	
+2025-09-02 15:00:28 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-02 15:01:35 From MeghaKumari to Everyone:
+	done
+	
+2025-09-02 15:01:50 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-02 15:03:12 From NagarajuJangili to Everyone:
+	Done
+	
+2025-09-02 15:03:26 From Imran Ahmad to Everyone:
+	done
+	
+2025-09-02 15:22:57 From Gopal Das to Everyone:
+	terraform fmt
+	
+2025-09-02 15:27:40 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-02 15:27:46 From Gopal Das to Everyone:
+	git stash
+	
+2025-09-02 15:27:47 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-02 15:27:51 From Gopal Das to Everyone:
+	change the rg name
+	
+2025-09-02 15:29:39 From Prasanth N to Everyone:
+	done
+	
+2025-09-02 15:30:45 From Imran Ahmad to Everyone:
+	done
+	
+2025-09-02 15:32:18 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-02 15:32:23 From YogendraSankarapu to Everyone:
+	done
+	
+2025-09-02 15:32:28 From NageshHebbar to Everyone:
+	done
+	
+2025-09-02 15:36:32 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-02 15:36:45 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-02 15:37:12 From Srikanth Maganti to Everyone:
+	👍
+	
+2025-09-02 16:12:43 From Imran Ahmad to Everyone:
+	done
+	
+2025-09-02 16:16:06 From Prasanth N to Everyone:
+	done
+	
+2025-09-02 16:16:17 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-02 16:21:12 From NagarajuJangili to Everyone:
+	Load balancing happening
+	And destroy done
+	
