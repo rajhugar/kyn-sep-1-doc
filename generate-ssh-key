@@ -1,0 +1,5 @@
+16 mkdir ssh-keys
+  17 cd .\ssh-keys\
+  18 ssh-keygen -m PEM -t rsa -b 4096 -C "azureuser@myserver" -f terraform-azure.pem
+  19 ls
+  cd ..
