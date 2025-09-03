@@ -1,0 +1,93 @@
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git branch
+* master
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git branch dev
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git branch
+  dev
+* master
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ cat main
+cat: main: No such file or directory
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ cat main.tf
+this is the frame of my project
+we are adding a new feature in main.tf file
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git checkout dev
+Switched to branch 'dev'
+
+gopal@GOPA-DESK MINGW64 ~/project-y (dev)
+$ cat main.tf
+this is the frame of my project
+we are adding a new feature in main.tf file
+
+gopal@GOPA-DESK MINGW64 ~/project-y (dev)
+$ echo "this is a new line in dev branch" >> main.tf
+
+gopal@GOPA-DESK MINGW64 ~/project-y (dev)
+$ cat main.tf
+this is the frame of my project
+we are adding a new feature in main.tf file
+this is a new line in dev branch
+
+gopal@GOPA-DESK MINGW64 ~/project-y (dev)
+$ git add main.tf
+warning: in the working copy of 'main.tf', LF will be replaced by CRLF the next time Git touches it
+
+gopal@GOPA-DESK MINGW64 ~/project-y (dev)
+$ git commit -m "added a new line in main.tf in dev branch"
+[dev 625c979] added a new line in main.tf in dev branch
+ 1 file changed, 1 insertion(+)
+gopal@GOPA-DESK MINGW64 ~/project-y (dev)
+$ cat main.tf
+this is the frame of my project
+we are adding a new feature in main.tf file
+this is a new line in dev branch
+
+gopal@GOPA-DESK MINGW64 ~/project-y (dev)
+$ git branch
+* dev
+  master
+
+gopal@GOPA-DESK MINGW64 ~/project-y (dev)
+$ git log
+commit 625c979aed987ea5f4aa629fdc6cd7c997cd2852 (HEAD -> dev)
+Author: gopal <gopal1409@gmail.com>
+Date:   Wed Sep 3 15:01:38 2025 +0530
+
+    added a new line in main.tf in dev branch
+
+commit fa9842304fcff9727ba75425382909673971e3e8 (master)
+Author: gopal <gopal1409@gmail.com>
+Date:   Wed Sep 3 14:32:44 2025 +0530
+
+    added a new line in main.tf
+
+commit a1a5659dd0d66eddd540978bf2b96e90ce06e8fa
+Author: gopal <gopal1409@gmail.com>
+Date:   Wed Sep 3 14:30:12 2025 +0530
+
+    intilized the project
+
+gopal@GOPA-DESK MINGW64 ~/project-y (dev)
+$ git checkout master
+Switched to branch 'master'
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ cat main.tf
+this is the frame of my project
+we are adding a new feature in main.tf file
+
+##finally lets merge the changes to the master branch from dev branch
+ 550  git checkout master
+  551  cat main.tf
+  552  git merge dev
+  553  cat main.tf
+  554  git branch
