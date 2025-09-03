@@ -1,0 +1,255 @@
+2025-09-03 09:47:07 From Gopal Das to Everyone:
+	terraform apply
+	
+2025-09-03 09:49:37 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-03 09:51:26 From YogendraSankarapu to Everyone:
+	done
+	
+2025-09-03 09:52:20 From Imran Ahmad to Everyone:
+	done
+	
+2025-09-03 09:53:35 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-03 09:54:03 From Jeevan to Everyone:
+	done
+	
+2025-09-03 09:54:52 From MeghaKumari to Everyone:
+	done
+	
+2025-09-03 09:57:13 From Srikanth Maganti to Everyone:
+	👍
+	
+2025-09-03 10:35:14 From Gopal Das to Everyone:
+	https://registry.terraform.io/providers/hashicorp/null/latest/docs/resources/resource
+	
+2025-09-03 10:49:40 From NagarajuJangili to Everyone:
+	Done
+	
+2025-09-03 10:51:36 From AsmaSarwar to Everyone:
+	Done
+	
+2025-09-03 10:52:02 From Prasanth N to Everyone:
+	done
+	
+2025-09-03 10:52:41 From ParijatKumar to Everyone:
+	done
+	
+2025-09-03 10:52:41 From NageshHebbar to Everyone:
+	done
+	
+2025-09-03 10:52:55 From Santhosh Vandrangi to Everyone:
+	done
+	
+2025-09-03 10:52:55 From YogendraSankarapu to Everyone:
+	done
+	
+2025-09-03 10:59:10 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-03 10:59:36 From Gopal Das to Everyone:
+	https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/bastion_host
+	
+2025-09-03 11:18:46 From Imran Ahmad to Everyone:
+	done
+	
+2025-09-03 11:18:50 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-03 11:19:03 From Prasanth N to Everyone:
+	done
+	
+2025-09-03 11:19:04 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-03 11:19:05 From MeghaKumari to Everyone:
+	done
+	
+2025-09-03 11:21:29 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-03 11:24:05 From Gopal Das to Everyone:
+	cd /tmp
+	
+2025-09-03 11:24:06 From Gopal Das to Everyone:
+	ls
+	
+2025-09-03 11:24:50 From Gopal Das to Everyone:
+	ssh -i terraform-azure.pem azureuser@privateipof
+	
+2025-09-03 11:25:02 From Gopal Das to Everyone:
+	exit
+	
+2025-09-03 11:28:48 From Srikanth Maganti to Everyone:
+	Done
+	
+2025-09-03 11:29:40 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-03 11:29:52 From Prasanth N to Everyone:
+	done
+	
+2025-09-03 11:31:20 From Imran Ahmad to Everyone:
+	done
+	
+2025-09-03 11:34:45 From NageshHebbar to Everyone:
+	done
+	
+2025-09-03 11:36:15 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-03 11:41:53 From NagarajuJangili to Everyone:
+	Done
+	
+2025-09-03 12:03:30 From YogendraMallikarjuna to Everyone:
+	back
+	
+2025-09-03 12:03:37 From Imran Ahmad to Everyone:
+	back
+	
+2025-09-03 12:03:42 From Rajkumar Hugar to Everyone:
+	back
+	
+2025-09-03 12:03:46 From NagarajuJangili to Everyone:
+	back
+	
+2025-09-03 12:04:19 From Santhosh Vandrangi to Everyone:
+	back
+	
+2025-09-03 12:12:15 From Gopal Das to Everyone:
+	https://github.com/gopal1409/terraform-amdoc-azure-bastion/tree/master/24-Terraform-Remote-State-Storage
+	
+2025-09-03 12:28:01 From Gopal Das to Everyone:
+	git pull
+	
+2025-09-03 12:29:53 From Gopal Das to Everyone:
+	delete this files and folder
+	
+2025-09-03 12:29:58 From Gopal Das to Everyone:
+	.terraform
+	
+2025-09-03 12:30:03 From Gopal Das to Everyone:
+	terraform.tfstate
+	
+2025-09-03 12:30:11 From Gopal Das to Everyone:
+	terraform.tfstate.backup
+	
+2025-09-03 12:30:14 From Gopal Das to Everyone:
+	lock file also
+	
+2025-09-03 12:30:23 From Gopal Das to Everyone:
+	terraform init
+	
+2025-09-03 12:30:54 From Gopal Das to Everyone:
+	terraform apply
+	
+2025-09-03 14:01:49 From Rajkumar Hugar to Everyone:
+	back
+	
+2025-09-03 14:03:54 From Prasanth N to Everyone:
+	back
+	
+2025-09-03 14:04:16 From YogendraMallikarjuna to Everyone:
+	back
+	
+2025-09-03 14:05:13 From NagarajuJangili to Everyone:
+	Back
+	
+2025-09-03 14:05:54 From YogendraSankarapu to Everyone:
+	back
+	
+2025-09-03 14:07:14 From ParijatKumar to Everyone:
+	back
+	
+2025-09-03 14:07:20 From Raghavendra Chitturi to Everyone:
+	back
+	
+2025-09-03 14:07:27 From MeghaKumari to Everyone:
+	back
+	
+2025-09-03 14:07:57 From Imran Ahmad to Everyone:
+	back
+	
+2025-09-03 14:34:10 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/git-command
+	
+2025-09-03 14:42:41 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-03 14:45:23 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-03 14:45:40 From Prasanth N to Everyone:
+	done
+	
+2025-09-03 15:04:45 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/git-branch
+	
+2025-09-03 15:11:12 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/git-branch
+	
+2025-09-03 15:12:16 From Prasanth N to Everyone:
+	done
+	
+2025-09-03 15:20:23 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-03 15:21:00 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-03 15:24:23 From Srikanth Maganti to Everyone:
+	+👍
+	
+2025-09-03 15:24:37 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-03 15:30:21 From MeghaKumari to Everyone:
+	done
+	
+2025-09-03 15:31:42 From Gopal Das to Everyone:
+	ssh-keygen -t rsa
+	
+2025-09-03 15:37:32 From Prasanth N to Everyone:
+	done
+	
+2025-09-03 15:37:39 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-03 15:37:44 From Srikanth Maganti to Everyone:
+	👍
+	
+2025-09-03 15:37:50 From Jeevan to Everyone:
+	done
+	
+2025-09-03 15:38:11 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-03 15:40:31 From Gopal Das to Everyone:
+	git push origin master
+	
+2025-09-03 15:42:11 From Gopal Das to Everyone:
+	git push origin --all
+	
+2025-09-03 16:07:39 From Prasanth N to Everyone:
+	back
+	
+2025-09-03 16:25:08 From Gopal Das to Everyone:
+	35 rm .git  36 git init  37 git add .  38 git commit -m "terraform module"
+	
+2025-09-03 16:32:24 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-03 16:34:59 From Imran Ahmad to Everyone:
+	done
+	
+2025-09-03 16:35:07 From Srikanth Maganti to Everyone:
+	done
+	
+2025-09-03 16:38:30 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-03 16:43:09 From Rajkumar Hugar to Everyone:
+	done
+	
