@@ -1,0 +1,141 @@
+#lets learn about git command 
+gopal@GOPA-DESK MINGW64 ~
+$ mkdir project-y
+
+gopal@GOPA-DESK MINGW64 ~
+$ cd project-y/
+
+gopal@GOPA-DESK MINGW64 ~/project-y
+$ git config --global user.name "gopal"
+
+gopal@GOPA-DESK MINGW64 ~/project-y
+$ git config --global user.email "gopal1409@gmail.com"
+
+gopal@GOPA-DESK MINGW64 ~/project-y
+$ touch main.tf
+
+gopal@GOPA-DESK MINGW64 ~/project-y
+$ touch DS_Strore
+
+gopal@GOPA-DESK MINGW64 ~/project-y
+$ touch secret
+
+gopal@GOPA-DESK MINGW64 ~/project-y
+$ ls
+DS_Strore  main.tf  secret
+#to check that git is managing this code or not git status 
+gopal@GOPA-DESK MINGW64 ~/project-y
+$ git status
+fatal: not a git repository (or any of the parent directories): .git
+
+gopal@GOPA-DESK MINGW64 ~/project-y
+$
+##lets intialzied it 
+$ git init
+Initialized empty Git repository in C:/Users/gopal/project-y/.git/
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        DS_Strore
+        main.tf
+        secret
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ ls -la
+total 36
+drwxr-xr-x 1 gopal 197121 0 Sep  3 14:27 ./
+drwxr-xr-x 1 gopal 197121 0 Sep  3 14:26 ../
+drwxr-xr-x 1 gopal 197121 0 Sep  3 14:27 .git/
+-rw-r--r-- 1 gopal 197121 0 Sep  3 14:26 DS_Strore
+-rw-r--r-- 1 gopal 197121 0 Sep  3 14:26 main.tf
+-rw-r--r-- 1 gopal 197121 0 Sep  3 14:26 secret
+#if you delet the .git directory all your versioing will be lost 
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ rm -rf .git
+
+gopal@GOPA-DESK MINGW64 ~/project-y
+$ git status
+fatal: not a git repository (or any of the parent directories): .git
+
+#lets create our first version 
+$ git init
+Initialized empty Git repository in C:/Users/gopal/project-y/.git/
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        DS_Strore
+        main.tf
+        secret
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ echo "this is the frame of my project" > main.tf
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git add main.tf
+warning: in the working copy of 'main.tf', LF will be replaced by CRLF the next time Git touches it
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   main.tf
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        DS_Strore
+        secret
+
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git commit -m "intilized the project"
+[master (root-commit) a1a5659] intilized the project
+ 1 file changed, 1 insertion(+)
+ create mode 100644 main.tf
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git status
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        DS_Strore
+        secret
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+gopal@GOPA-DESK MINGW64 ~/project-y (master)
+$ git log
+commit a1a5659dd0d66eddd540978bf2b96e90ce06e8fa (HEAD -> master)
+Author: gopal <gopal1409@gmail.com>
+Date:   Wed Sep 3 14:30:12 2025 +0530
+
+    intilized the project
+###lets modify the main.tf file 
+ 524  echo "we are adding a new feature in main.tf file" >> main.tf
+  525  git status
+  526  git diff
+  527  git add main.tf
+  528  git commit -m "added a new line in main.tf"
+  #this will show the new commit
+  529  git log
+
+
