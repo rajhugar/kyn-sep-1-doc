@@ -1,0 +1,204 @@
+2025-09-04 10:05:30 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/git%20reset%20and%20stash%20command
+	
+2025-09-04 10:48:48 From Gopal Das to Everyone:
+	module "compute" {source = "github.com/gopal1409/ter-mod-1sep.git"  resource_group_name = "saint-dev-gopal"  environment         = "sap"  business_devision   = "hrms"  vnet_name           = "hrms"}
+	
+2025-09-04 11:09:35 From NageshHebbar to Everyone:
+	done
+	
+2025-09-04 11:11:08 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-04 11:11:28 From ParijatKumar to Everyone:
+	done
+	
+2025-09-04 11:51:16 From MeghaKumari to Everyone:
+	back
+	
+2025-09-04 12:24:06 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-04 12:24:09 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-04 12:24:24 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-04 12:24:34 From Prasanth N to Everyone:
+	done
+	
+2025-09-04 12:24:39 From NageshHebbar to Everyone:
+	done
+	
+2025-09-04 12:25:10 From YogendraSankarapu to Everyone:
+	done
+	
+2025-09-04 12:25:53 From MeghaKumari to Everyone:
+	done
+	
+2025-09-04 12:26:03 From NagarajuJangili to Everyone:
+	Done
+	
+2025-09-04 12:36:19 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-04 12:36:32 From Jeevan to Everyone:
+	done
+	
+2025-09-04 12:37:09 From YogendraSankarapu to Everyone:
+	done
+	
+2025-09-04 12:37:14 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-04 12:37:17 From Imran Ahmad to Everyone:
+	done
+	
+2025-09-04 12:37:18 From Prasanth N to Everyone:
+	done
+	
+2025-09-04 12:37:20 From MeghaKumari to Everyone:
+	done
+	
+2025-09-04 12:37:22 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-04 12:37:28 From NagarajuJangili to Everyone:
+	Done
+	
+2025-09-04 12:44:18 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-04 12:45:53 From NageshHebbar to Everyone:
+	done
+	
+2025-09-04 12:46:51 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-04 12:47:02 From YogendraSankarapu to Everyone:
+	done
+	
+2025-09-04 12:51:03 From Gopal Das to Everyone:
+	2:00
+	
+2025-09-04 13:59:02 From Rajkumar Hugar to Everyone:
+	back
+	
+2025-09-04 14:02:11 From NageshHebbar to Everyone:
+	back
+	
+2025-09-04 14:02:17 From YogendraMallikarjuna to Everyone:
+	back
+	
+2025-09-04 14:04:04 From MeghaKumari to Everyone:
+	back
+	
+2025-09-04 14:04:13 From Jeevan to Everyone:
+	back
+	
+2025-09-04 14:06:29 From Imran Ahmad to Everyone:
+	back
+	
+2025-09-04 14:06:30 From NagarajuJangili to Everyone:
+	Back
+	
+2025-09-04 14:06:35 From ParijatKumar to Everyone:
+	back
+	
+2025-09-04 14:06:44 From YogendraSankarapu to Everyone:
+	back
+	
+2025-09-04 14:07:28 From Srikanth Maganti to Everyone:
+	back
+	
+2025-09-04 14:08:09 From Raghavendra Chitturi to Everyone:
+	back
+	
+2025-09-04 14:08:12 From Santhosh Vandrangi to Everyone:
+	back
+	
+2025-09-04 14:10:15 From Gopal Das to Everyone:
+	11 rm .git  12 git init  13 git add .  14 git commit -m "going towards azure repo"
+	
+2025-09-04 14:15:25 From Gopal Das to Everyone:
+	ssh-keygen -t rsa
+	
+2025-09-04 14:17:20 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-04 14:23:32 From Prasanth N to Everyone:
+	done
+	
+2025-09-04 14:28:07 From NageshHebbar to Everyone:
+	done
+	
+2025-09-04 14:28:29 From Rajkumar Hugar to Everyone:
+	done
+	
+2025-09-04 14:30:23 From Gopal Das to Everyone:
+	git remote remove origin
+	
+2025-09-04 14:32:08 From AsmaSarwar to Everyone:
+	done
+	
+2025-09-04 14:33:37 From Raghavendra Chitturi to Everyone:
+	done
+	
+2025-09-04 14:33:44 From NageshHebbar to Everyone:
+	done
+	
+2025-09-04 15:12:01 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/agent%20installation
+	
+2025-09-04 15:14:00 From YogendraMallikarjuna to Everyone:
+	Done
+	
+2025-09-04 15:25:12 From NageshHebbar to Everyone:
+	done
+	
+2025-09-04 15:51:45 From Gopal Das to Everyone:
+	imran
+	
+2025-09-04 15:51:47 From Gopal Das to Everyone:
+	20.84.57.218
+	
+2025-09-04 15:51:51 From Gopal Das to Everyone:
+	username imran
+	
+2025-09-04 15:51:57 From Gopal Das to Everyone:
+	pass: Admin@12345678
+	
+2025-09-04 16:11:06 From Rajkumar Hugar to Everyone:
+	back
+	
+2025-09-04 16:11:10 From YogendraMallikarjuna to Everyone:
+	Back
+	
+2025-09-04 16:13:50 From YogendraSankarapu to Everyone:
+	back
+	
+2025-09-04 16:14:11 From NagarajuJangili to Everyone:
+	back
+	
+2025-09-04 16:15:19 From NageshHebbar to Everyone:
+	back
+	
+2025-09-04 16:15:21 From ParijatKumar to Everyone:
+	back
+	
+2025-09-04 16:15:23 From Santhosh Vandrangi to Everyone:
+	back
+	
+2025-09-04 16:15:26 From Imran Ahmad to Everyone:
+	back
+	
+2025-09-04 16:15:31 From Raghavendra Chitturi to Everyone:
+	back
+	
+2025-09-04 16:15:32 From Jeevan to Everyone:
+	back
+	
+2025-09-04 16:25:45 From Gopal Das to Everyone:
+	https://gitlab.com/gopal1409/kyn-sep-1-doc/-/blob/main/terraform-apply-pipeline
+	
