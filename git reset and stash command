@@ -1,0 +1,36 @@
+ 500  cd project-y/
+  501  git status
+  502  echo "we are poracticing git stash" >> main.tf
+  503  git status
+  504  git stash
+  505  git status
+  506  git stash list
+  507  echo "we are poracticing git stash1" >> main.tf
+  508  git status
+  509  git stash
+  510  git status
+  511  git stash list
+  512  git stash pop stash@{1}
+  513  cat main.tf
+  514  git stash show
+  515  git branch
+  516  clear
+  517  echo "this is a new change in staging" >> main.tf
+  518  git status
+  519  git add .
+  520  git status
+  521  git reset
+  522  git status
+  523  git add main.tf
+  524  git commit -m "we have added a new line in main.tf"
+  525  git log
+  526  git commit --amend
+  527  git status
+  528  git reflog
+  529  git reset --hard HEAD@{1}
+  530  git status
+  531  git reset --hard HEAD@{2}
+  532  git status
+  533  git reflog
+  534  git reset --soft HEAD@{3}
+  535  git status
