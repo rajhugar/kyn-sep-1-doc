@@ -1,0 +1,6 @@
+ 2  mkdir agent
+    3  cd agent
+    4  wget https://download.agent.dev.azure.com/agent/4.260.0/vsts-agent-linux-x64-4.260.0.tar.gz
+    5  tar zxvf vsts-agent-linux-x64-4.260.0.tar.gz
+    6  ls
+    7  ./config.sh
